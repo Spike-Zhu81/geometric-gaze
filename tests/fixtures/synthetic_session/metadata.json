@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "participant_alias": "synthetic",
+  "session_id": "synthetic-replay",
+  "kind": "evaluation",
+  "created_at": "2026-08-14T00:00:00+09:00",
+  "screen_width_px": 1000,
+  "screen_height_px": 500,
+  "random_seed": 7
+}

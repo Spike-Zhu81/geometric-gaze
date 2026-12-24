@@ -1,0 +1,3 @@
+{"timestamp_ms":100,"target":{"name":"center","normalized":{"x":0.5,"y":0.5},"repetition":0}}
+{"timestamp_ms":110,"target":{"name":"center","normalized":{"x":0.5,"y":0.5},"repetition":0}}
+{"timestamp_ms":120,"target":{"name":"center_right","normalized":{"x":0.9,"y":0.5},"repetition":0}}

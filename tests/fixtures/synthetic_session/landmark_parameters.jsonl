@@ -1,0 +1,3 @@
+{"timestamp_ms":100,"pupil_x":0.5,"blink":false}
+{"timestamp_ms":110,"pupil_x":0.5,"blink":true}
+{"timestamp_ms":120,"pupil_x":0.52,"blink":false}

@@ -1,0 +1,39 @@
+[project]
+name = "geometric-gaze"
+version = "0.1.0"
+description = "Webcam gaze estimation with guided calibration and offline evaluation"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "jax==0.4.38",
+  "jaxlib==0.4.38",
+  "matplotlib>=3.11,<4",
+  "mediapipe==0.10.21",
+  "numpy>=1.26,<2",
+  "opencv-contrib-python==4.11.0.86",
+]
+
+[project.scripts]
+gaze-record = "gaze_lab.apps.record:main"
+gaze-record-pair = "gaze_lab.apps.record_pair:main"
+gaze-calibrate = "gaze_lab.apps.calibrate:main"
+gaze-demo = "gaze_lab.apps.demo:main"
+gaze-evaluate = "gaze_lab.apps.evaluate:main"
+
+[dependency-groups]
+dev = ["pytest>=9.1,<10"]
+
+[build-system]
+requires = ["uv_build>=0.11.32,<0.12"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "gaze_lab"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = [
+  "model: requires a local MediaPipe model bundle",
+  "camera: requires camera permission",
+]
